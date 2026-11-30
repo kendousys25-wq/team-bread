@@ -7,6 +7,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/todaysBread.css">
     <title>Document</title>
 </head>
 
@@ -31,43 +32,36 @@
         </nav>
     </div>
     <main>
-        <h1 class="section-title">本日のおすすめのパン</h1>
+        <h2 class="section-title text-center">本日のおすすめのパン</h2>
         <hr>
         <div class="container mt-5">
-            <h3 class="text-center my-4">グランドメニュー</h3>
-            <div class="d-flex justify-content-around">
-                <div>
-                    <div class="card" style="width: 20rem;">
-                        <img src="image/croissant.jpg" class="card-img-top" alt="...">
+            <h3 class="text-center my-4">期間限定のパン</h3>
+            <div class="row justify-content-around g-4">
+                <div class="col-auto">
+                    <div class="card h-100" style="width: 20rem;">
+                        <img src="image/eggtsuna.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
-                            <p><strong>クロワッサン</strong></p>
+                            <p class="d-flex justify-content-between">
+                                <strong>エッグパン・ツナパン</strong>
+                                <strong class="right-part">340円(税込み)</strong>
+                            </p>
                             <p class="card-text">
-                            発酵バターを何層にも丁寧に折り込み、高温で一気に焼き上げました。<br>
-                            パリッと軽やかな食感と、噛むほどに広がる芳醇なバターの香りをお楽しみいただける一品です。                            
+                            濃厚でまろやかな「たまごサラダ」と、旨みたっぷりの「ツナマヨ」を一度に味わえる満足感抜群のオープンサンドです。ランチやブランチにおすすめです。                      
                             </p>
                         </div>
                     </div>
                 </div>
-                <div>
-                    <div class="card" style="width: 20rem;">
-                        <img src="image/YakisobaPan.jpg" class="card-img-top" alt="...">
+                <div class="col-auto">
+                    <div class="card h-100" style="width: 20rem;">
+                        <img src="image/Hotsand.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
-                            <p><strong>焼きそばパン</strong></p>
-                            <p class="card-text">
-                            お店特製の焼きそばを挟んだ昔懐かしい焼きそばパンです。<br>
-                            幅広い世代のお客様から好評な人気商品です。        
+                            <p class="d-flex justify-content-between">
+                                <strong>ホットサンド</strong>
+                                <strong class="right-part">380円(税込み)</strong>
                             </p>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="card" style="width: 20rem;">
-                        <img src="image/chocoCorone.jpg" class="card-img-top" alt="...">
-                        <div class="card-body">
-                            <p><strong>チョココロネ</strong></p>
                             <p class="card-text">
-                            チョコレートクリームがたっぷりと入った王道なチョココロネです。<br>
-                            昼食にはもちろんのこと、お子様の3時のおやつにもおすすめな商品です。
+                            こんがり美しい焼き目をつけたサクサクのトーストに、みずみずしいトマトとシャキシャキのレタスをサンドしました。<br>
+                            軽やかでありながら食べ応えのある一品です。          
                             </p>
                         </div>
                     </div>
@@ -75,28 +69,50 @@
             </div>
         </div>
 
-        <div class="container mt-5">
-            <h3 class="text-center my-4">期間限定のパン</h3>
-            <div class="d-flex justify-content-around">
-                <div>
-                    <div class="card" style="width: 20rem;">
-                        <img src="image/eggtsuna.jpg" class="card-img-top" alt="...">
+        <div class="container mt-5 mb-5">
+            <h3 class="text-center my-4">グランドメニュー</h3>
+            <div class="row justify-content-around g-4">
+                <div class="col-auto">
+                    <div class="card h-100" style="width: 20rem;">
+                        <img src="image/croissant.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
-                            <p><strong>エッグパン・ツナパン</strong></p>
+                            <p class="d-flex justify-content-between">
+                                <strong>クロワッサン</strong>
+                                <strong class="right-part">260円(税込み)</strong>
+                            </p>
                             <p class="card-text">
-                            濃厚でまろやかな「たまごサラダ」と、旨みたっぷりの「ツナマヨ」を一度に味わえる満足感抜群のオープンサンドです。ランチやブランチにおすすめです。                      
+                            発酵バターを何層にも丁寧に折り込み、高温で一気に焼き上げました。<br>
+                            パリッと軽やかな食感と、噛むほどに広がる芳醇なバターの香りをお楽しみいただける一品です。                            
                             </p>
                         </div>
                     </div>
                 </div>
-                <div>
-                    <div class="card" style="width: 20rem;">
-                        <img src="image/Hotsand.jpg" class="card-img-top" alt="...">
+                <div class="col-auto">
+                    <div class="card h-100" style="width: 20rem;">
+                        <img src="image/YakisobaPan.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
-                            <p><strong>ホットサンド</strong></p>
+                            <p class="d-flex justify-content-between">
+                                <strong>焼きそばパン</strong>
+                                <strong class="right-part">250円(税込み)</strong>
+                            </p>
                             <p class="card-text">
-                            こんがり美しい焼き目をつけたサクサクのトーストに、みずみずしいトマトとシャキシャキのレタスをサンドしました。<br>
-                            軽やかでありながら食べ応えのある一品です。          
+                            お店特製の焼きそばを挟んだ昔懐かしい焼きそばパンです。<br>
+                            幅広い世代のお客様から好評な人気商品です。        
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-auto">
+                    <div class="card h-100" style="width: 20rem;">
+                        <img src="image/chocoCorone.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <p class="d-flex justify-content-between">
+                                <strong>チョココロネ</strong>
+                                <strong class="right-part">210円(税込み)</strong>
+                            </p>
+                            <p class="card-text">
+                            チョコレートクリームがたっぷりと入った王道なチョココロネです。<br>
+                            昼食にはもちろんのこと、お子様の3時のおやつにもおすすめな商品です。
                             </p>
                         </div>
                     </div>
