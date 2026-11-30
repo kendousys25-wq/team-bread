@@ -1,3 +1,43 @@
 body{
     background-color: #fdfcdf;
 }
+
+.navbar{
+    border-bottom: #afafaf solid 1px;
+}
+
+/* ヘッダーのロゴ（画像の円の部分だけを丸く切り抜いて表示） */
+.brand-logo{
+    display: inline-block;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.brand-logo img{
+    width: 100%;
+    height: 100%;
+    transform: scale(1.4);
+}
+
+/* ヘッダーのメニュー文字 */
+.navbar .nav-link{
+    font-size: 1.15rem;
+    margin-left: 0.5rem;
+}
+
+/* トップページ WELCOME のロゴ（ヘッダーと同じく円の部分だけ表示） */
+.hero-logo{
+    display: inline-block;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.hero-logo img{
+    width: 100%;
+    height: 100%;
+    transform: scale(1.4);
+}
