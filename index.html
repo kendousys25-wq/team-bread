@@ -1,29 +1,27 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-
+    <title>ジョビパン</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <title>町のパン屋さん</title>
 </head>
-
 <body>
-    <!-- header -->
-    <div class="header">
+
+    <div>
         <nav class="navbar navbar-expand-lg">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#">町のパン屋さん</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <span class="brand-logo"><img src="image/breadStoreIcon.jpg" alt="ジョビパン ロゴ"></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                     <div class="navbar-nav">
                         <a class="nav-link" href="todaysBread.html">今日のパン</a>
-                        <a class="nav-link" href="ranking.html">人気ランキング</a>
+                        <a class="nav-link" href="ranking.html">ランキング</a>
                         <a class="nav-link" href="history.html">お店の歩み</a>
                         <a class="nav-link" href="access.html">アクセス</a>
                     </div>
@@ -31,48 +29,106 @@
             </div>
         </nav>
     </div>
-    <!-- パン屋の店の画像 -->
-    <!-- <div class="container">
-        <img src="image/shop.jpg" class="img-fluid" alt="...">
-    </div> -->
 
-    <!-- 以下本文 -->
-    <div class="container mt-5">
+    <main class="container py-5">
+
+        <!-- ようこそ -->
+        <div class="text-center mb-5">
+            <p class="text-secondary">WELCOME</p>
+            <span class="hero-logo mb-3"><img src="image/breadStoreIcon.jpg" alt="ジョビパン ロゴ"></span>
+            <!-- <h1 class="fw-bold">ジョビパン</h1> -->
+            <p class="lead">毎日の食卓に、焼きたてのしあわせを。</p>
+            <p>地域の皆様においしいパンを届けたいという思いで、<br>
+                一つひとつ心を込めて焼き上げています。</p>
+        </div>
+
+        <hr class="my-5">
+
         <!-- 本日のパン -->
-        <h3 class="text-center my-4">本日のパン</h3>
-        <div class="d-flex justify-content-around">
-            <div>
-                <div class="card" style="width: 20rem;">
-                    <img src="image/croissant.jpg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <p><strong>クロワッサン</strong></p>
-                        <p class="card-text">本日の特選パンです。お召し上がりください。</p>
+        <div class="text-center mb-4">
+            <p class="text-secondary">TODAY'S BREAD</p>
+            <h2 class="fw-bold">本日のパン</h2>
+            <p>今日いちばんのおすすめをご紹介します。</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="border rounded p-3 h-100 text-center">
+                            <img src="image/croissant.jpg" class="img-fluid rounded mb-3" alt="クロワッサン">
+                            <h2 class="h4">クロワッサン</h2>
+                            <p class="mb-0">本日の特選パンです。<br>お召し上がりください。</p>
+                        </div>
                     </div>
-                </div>
-            </div>
-            <div>
-                <div class="card" style="width: 20rem;">
-                    <img src="image/france.jpg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <p><strong>フランスパン</strong></p>
-                        <p class="card-text">本日の特選パンです。お召し上がりください。</p>
+                    <div class="col-md-4 mb-4">
+                        <div class="border rounded p-3 h-100 text-center">
+                            <img src="image/france.jpg" class="img-fluid rounded mb-3" alt="フランスパン">
+                            <h2 class="h4">フランスパン</h2>
+                            <p class="mb-0">本日の特選パンです。<br>お召し上がりください。</p>
+                        </div>
                     </div>
-                </div>
-            </div>
-            <div>
-                <div class="card" style="width: 20rem;">
-                    <img src="image/eggtsuna.jpg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <p><strong>たまごツナサンド</strong></p>
-                        <p class="card-text">本日の特選パンです。お召し上がりください。</p>
+                    <div class="col-md-4 mb-4">
+                        <div class="border rounded p-3 h-100 text-center">
+                            <img src="image/eggtsuna.jpg" class="img-fluid rounded mb-3" alt="たまごツナサンド">
+                            <h2 class="h4">たまごツナサンド</h2>
+                            <p class="mb-0">本日の特選パンです。<br>お召し上がりください。</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- footer -->
-    <div>
 
-    </div>
+        <div class="text-center">
+            <a href="todaysBread.html" class="btn btn-dark">今日のパンをもっと見る</a>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- ページ案内 -->
+        <div class="text-center mb-4">
+            <p class="text-secondary">CONTENTS</p>
+            <h2 class="fw-bold">ジョビパンのこと</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="border rounded p-4 mb-4">
+                    <p class="text-secondary">RANKING</p>
+                    <h3>人気ランキング</h3>
+                    <p>お客様に選ばれている人気のパンをランキングで紹介しています。</p>
+                    <a href="ranking.html" class="btn btn-outline-dark">ランキングを見る</a>
+                </div>
+
+                <div class="border rounded p-4 mb-4">
+                    <p class="text-secondary">OUR STORY</p>
+                    <h3>お店の歩み</h3>
+                    <p>皆様に支えられ、当店は10周年を迎えました。パンとともに歩んできた私たちの物語です。</p>
+                    <img src="image/Anniversary.jpg" class="img-fluid rounded mb-3" alt="10周年記念">
+                    <div>
+                        <a href="history.html" class="btn btn-outline-dark">お店の歩みを見る</a>
+                    </div>
+                </div>
+
+                <div class="border rounded p-4 mb-4">
+                    <p class="text-secondary">ACCESS</p>
+                    <h3>アクセス</h3>
+                    <p>お店の場所や営業時間はこちらからご確認いただけます。</p>
+                    <a href="access.html" class="btn btn-outline-dark">アクセスを見る</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 締め -->
+        <div class="text-center mt-5">
+            <h2 class="fw-bold">ご来店をお待ちしています</h2>
+            <p>焼きたてのおいしさと笑顔をお届けします。</p>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
